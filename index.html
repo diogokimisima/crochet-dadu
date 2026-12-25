@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crochet da Du</title>
+<meta name="claude:search" content="Catálogo da Crochet da Du, peças de crochê feitas à mão sob encomenda. A pessoa filtra por categoria, passa as fotos, abre a peça e copia uma mensagem de pedido pronta para o direct do Instagram. Traz também os cuidados de lavagem. Visual claro, creme e azul. Também: loja, vitrine, landing page.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Elsie:wght@400&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fbf6ee;--card:#fffdf9;--ink:#1c3447;--muted:#566b7b;--line:#e3ddd2;--azul:#aed4f1;--azul-claro:#e2f0fa;--marinho:#1f3a52;--r:14px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:136px}
+html.travado{overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+.w{max-width:1200px;margin:0 auto;padding-inline:16px}
+h1,h2{font-family:Elsie,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}button,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #2b6a99;outline-offset:2px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border:0;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;transition:background .15s,transform .1s}
+.btn:active{transform:scale(.98)}
+.pri{background:var(--marinho);color:#fff}.pri:hover{background:#2b4d6b}
+.sec{background:var(--azul-claro);color:var(--marinho)}.sec:hover{background:var(--azul)}
+.fotos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.fotos::-webkit-scrollbar,.chips::-webkit-scrollbar,.minis::-webkit-scrollbar{display:none}
+.fotos img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:center;scroll-snap-stop:always;display:block}
+svg{flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.topo{padding-block:12px}
+.topo .w{display:flex;align-items:center;justify-content:space-between}
+.topo img{width:112px;height:auto;display:block}
+.hero{position:relative;overflow:hidden;background:var(--azul);border-radius:20px;display:grid;grid-template-columns:1.12fr 1fr;min-height:264px}
+.hero div{position:relative;z-index:1;padding:24px 4px 24px 20px;display:flex;flex-direction:column;justify-content:center;gap:12px;align-items:flex-start}
+.hero h1{font-size:clamp(29px,8vw,60px)}
+.hero p{font-size:15px;line-height:1.4}
+.hero img{position:absolute;right:0;top:0;width:48%;height:100%;object-fit:cover;object-position:38% 30%;clip-path:ellipse(100% 78% at 100% 46%)}
+@media(min-width:760px){.topo img{width:150px}.hero{min-height:400px}.hero div{padding:48px;gap:18px}.hero p{font-size:18px;max-width:24em}.hero img{width:52%;object-position:50% 24%}}
+</style>
+<header class="topo"><div class="w">
+<img src="img/logo.webp" alt="Crochet da Du" width="600" height="295">
+<a class="btn sec" href="https://www.instagram.com/crochet_dadu/" target="_blank" rel="noopener"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg>Instagram</a>
+</div></header>
+<section class="w"><div class="hero">
+<div><h1>Peças de crochê feitas à mão</h1><p>Sob encomenda, em Araçatuba&#8209;SP.</p></div>
+<img src="img/cardigan-square.webp" alt="Mulher vestindo o cardigan square, em crochê azul e creme">
+</div></section>
+
+<style>
+.barra{position:sticky;top:0;z-index:5;background:var(--bg);margin-top:20px;border-bottom:1px solid var(--line)}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-block:10px;scroll-padding-inline:16px}
+.chips button{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);font-weight:600;font-size:15px}
+.chips button span{font-weight:500;color:var(--muted);margin-left:4px}
+.chips button[aria-pressed=true]{background:var(--marinho);border-color:var(--marinho);color:#fff}
+.chips button[aria-pressed=true] span{color:#cfe4f5}
+.grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-block:20px 48px}
+.peca{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.capa{position:relative}
+.capa .fotos{aspect-ratio:4/5;background:var(--azul-claro);cursor:pointer}
+.selo{position:absolute;top:8px;right:8px;display:flex;align-items:center;gap:5px;background:rgba(28,52,71,.86);color:#fff;font-size:13px;font-weight:600;line-height:1;padding:7px 9px;border-radius:14px;pointer-events:none}
+.pontos{position:absolute;left:0;right:0;bottom:9px;display:flex;justify-content:center;pointer-events:none}
+.pontos span{display:flex;gap:5px;padding:5px 7px;border-radius:10px;background:rgba(28,52,71,.55)}
+.pontos i{width:6px;height:6px;border-radius:3px;background:rgba(255,255,255,.55);transition:width .2s}
+.pontos i.on{width:14px;background:#fff}
+.info{padding:12px;display:flex;flex-direction:column;flex:1}
+.info h3{margin:0;font-size:16px;line-height:1.25;font-weight:600}
+.info h3 button{all:unset;cursor:pointer}
+.info h3 button:focus-visible{outline:3px solid #2b6a99;outline-offset:2px}
+.fio{font-size:13px;line-height:1.35;color:var(--muted);margin-top:3px}
+.preco{font-weight:700;font-size:17px;margin:auto 0 10px;padding-top:8px}
+.info .btn{padding:0 8px}
+@media(min-width:760px){.chips{flex-wrap:wrap}.grade{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-top:28px}.info{padding:16px}}
+@media(min-width:1040px){.grade{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+<nav class="barra" aria-label="Categorias"><div class="w chips" id="chips"></div></nav>
+<main class="w grade" id="grade"></main>
+
+<style>
+.fim{background:var(--azul);padding-block:40px}
+.fim h2{font-size:clamp(28px,5vw,40px);margin-bottom:24px}
+.fim ol{list-style:none;margin:0;padding:0;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.fim b{display:block;font-size:17px}
+.rodape{padding-block:24px 32px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px}
+.rodape a{color:var(--ink);font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+</style>
+<section class="fim"><div class="w"><h2>Como encomendar</h2><ol>
+<li><b>Escolha a peça</b>Toque nela para ver as fotos, o fio e o preço.</li>
+<li><b>Toque em Encomendar</b>A mensagem do pedido já vem escrita, e você pode mudar o que quiser.</li>
+<li><b>Cole no direct e envie</b>O preço pode variar de acordo com a quantidade de material utilizada.</li>
+</ol></div></section>
+<style>
+.cuidados{padding-block:40px}
+.cuidados h2{font-size:clamp(28px,5vw,40px);margin-bottom:20px}
+.cuidados ul{list-style:none;margin:0;padding:0;display:grid;gap:0 32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.cuidados li{display:flex;align-items:center;gap:14px;padding-block:12px;border-bottom:1px solid var(--line);font-weight:500}
+.cuidados li span{flex:none;width:44px;height:44px;border-radius:12px;background:var(--azul-claro);color:var(--marinho);display:grid;place-items:center}
+</style>
+<section class="cuidados" id="cuidados"><div class="w"><h2>Cuidados especiais</h2><ul>
+<li><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l2 11h14l2-11M3 8c2 2 4 2 6 0s4-2 6 0 4 2 6 0"/></svg></span>Lavar à mão ou à máquina, em ciclo delicado</li>
+<li><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 01-12 0c0-4.500 6-11 6-11z"/></svg></span>Lavar com sabão neutro</li>
+<li><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3zM8.500 11l7 6M15.500 11l-7 6"/></svg></span>Não usar cloro nem produtos corrosivos</li>
+<li><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9c5 0 5 6 10 6h6M4 15c5 0 5-6 10-6h6M4 4l16 16"/></svg></span>Não torcer, apenas apertar, para não deformar</li>
+<li><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.500A8 8 0 019.500 4 8 8 0 1020 14.500z"/></svg></span>Secar na sombra</li>
+<li><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M7 6v3h10V6M7 9v10h10V9"/></svg></span>Secar na horizontal ou pendurar sem prendedores</li>
+</ul></div></section>
+<footer class="w rodape"><span>Crochet da Du, Araçatuba&#8209;SP</span><a href="https://www.instagram.com/crochet_dadu/" target="_blank" rel="noopener">@crochet_dadu</a></footer>
+
+<style>
+dialog{border:0;padding:0;color:var(--ink);background:var(--card);width:100%;max-width:100%;margin:auto 0 0;max-height:94dvh;border-radius:20px 20px 0 0;overflow:hidden}
+dialog[open]{display:flex;flex-direction:column;animation:sobe .28s cubic-bezier(.2,.8,.2,1)}
+dialog::backdrop{background:rgba(20,36,50,.55)}
+@keyframes sobe{from{transform:translateY(60px);opacity:.4}}
+.rola{overflow-y:auto;overscroll-behavior:contain;flex:1}
+.palco{position:relative}
+.palco .fotos{height:min(50dvh,560px);background:var(--azul-claro)}
+.quadro{position:relative;flex:0 0 100%;height:100%;overflow:hidden;scroll-snap-align:center;scroll-snap-stop:always}
+.quadro img{position:absolute;inset:0;object-fit:contain}
+.quadro .fundo{inset:-24px;width:calc(100% + 48px);height:calc(100% + 48px);object-fit:cover;filter:blur(18px);opacity:.45}
+.redondo{position:absolute;width:44px;height:44px;border-radius:22px;border:0;background:var(--card);display:grid;place-items:center;box-shadow:0 1px 4px rgba(20,36,50,.25)}
+.fechar{top:12px;right:12px;z-index:2}
+.ant{left:12px;top:calc(50% - 22px)}.prox{right:12px;top:calc(50% - 22px)}
+.palco .selo{top:auto;right:auto;left:12px;bottom:12px}
+.minis{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:3px 3px 0;margin:0 -3px 16px}
+.minis button{flex:none;width:56px;height:56px;padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;background:none}
+.minis button[aria-pressed=true]{border-color:var(--marinho)}
+.minis img{width:100%;height:100%;object-fit:cover;display:block;border-radius:7px}
+.corpo{padding:16px 16px 20px}
+.linha{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.linha h2{font-size:28px}.linha b{font-size:20px;white-space:nowrap}
+.corpo .fio{font-size:15px}
+.corpo label{display:block;font-weight:600;font-size:15px;margin:20px 0 6px}
+textarea{display:block;width:100%;min-height:122px;font-size:16px;line-height:1.45;padding:12px;border:1px solid #8a9aa7;border-radius:10px;background:#fff;resize:vertical}
+.dica{font-size:14px;color:var(--muted);margin-top:8px}
+.acao{padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);display:grid;gap:8px}
+.acao .btn{min-height:50px;font-size:16px}
+#aviso{font-size:14px;font-weight:600;text-align:center}#aviso:empty{display:none}
+@media(min-width:760px){dialog{margin:auto;width:min(920px,92vw);height:min(620px,90dvh);border-radius:20px}dialog .rola{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr);overflow:hidden}.palco .fotos{height:100%}.palco{height:100%}.corpo{overflow-y:auto;padding:28px 24px}.fechar{top:16px;right:16px}.linha{display:block}.minis{margin-right:48px;flex-wrap:wrap}}
+</style>
+<dialog id="folha" aria-labelledby="fNome">
+<button class="redondo fechar" id="fechar" type="button" aria-label="Fechar"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<div class="rola" id="rola">
+<div class="palco" id="palco"></div>
+<div class="corpo">
+<div class="minis" id="minis"></div>
+<div class="linha"><h2 id="fNome"></h2><b id="fPreco"></b></div>
+<p class="fio" id="fFio"></p>
+<label for="msg">Sua mensagem</label>
+<textarea id="msg"></textarea>
+<p class="dica" id="dica">Ao tocar no botão, a mensagem é copiada e o direct abre. Lá, é só colar e enviar.</p>
+</div></div>
+<div class="acao"><p id="aviso" role="status"></p>
+<a class="btn pri" id="enviar" href="https://ig.me/m/crochet_dadu" target="_blank" rel="noopener"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></svg><span id="rotulo">Copiar e abrir o direct</span></a></div>
+</dialog>
+
+<script>
+{
+// [categoria, nome, fio, preço, fotos, cores (uma por foto, quando cada foto é uma opção)]
+const M='algodão mercerizado';
+const PECAS=[
+['Bolsas','Bolsa triângulo','','R$ 270',['bolsa-triangulo-1','bolsa-triangulo-2','bolsa-triangulo-3'],['amarela e azul-clara','roxa','bege e branca']],
+['Bolsas','Clutch','','R$ 180',['clutch-3','clutch-2','clutch-1','clutch-4','clutch-5','clutch-6'],['azul e branca','vinho','verde-escura e branca','marrom','verde-água e branca','branca com azul']],
+['Bolsas','Bolsa flor','Fio náutico','R$ 260',['bolsa-flor-1','bolsa-flor-2'],['pink','verde']],
+['Bolsas','Bolsa pipoca','Fio de lã','R$ 275',['bolsa-pipoca']],
+['Cardigans','Cardigan losango','Fio Barroco, algodão','R$ 880',['cardigan-losango']],
+['Cardigans','Cardigan Anna','Fio Classic Pull, acrílico','R$ 450',['cardigan-anna']],
+['Cardigans','Cardigan square','Fio Club 500, algodão','R$ 400',['cardigan-square']],
+['Cardigans','Cardigan','Fio Mollet, acrílico','R$ 350',['cardigan']],
+['Blusas','Colete com franjas','Fio Charme, '+M,'R$ 180',['colete-franjas']],
+['Blusas','Regata floral','Fio Anne, '+M,'R$ 160',['regata-floral']],
+['Blusas','Blusa painel','Fio Anne, '+M,'R$ 160',['blusa-painel']],
+['Blusas','Top Cala','Fio Anne, '+M,'R$ 160',['top-cala']],
+['Blusas','Top assimétrico','Fio Anne, '+M,'R$ 120',['top-assimetrico']],
+['Blusas','Bata','Fio Barroco, algodão','R$ 120',['bata']],
+['Blusas','Blusa rede','Fio Anne, '+M,'R$ 120',['blusa-rede']],
+['Blusas','Top franja','Fio Encanto, viscose','R$ 200',['top-franja']],
+['Blusas','Top Maju','Fio Encanto, viscose','R$ 200',['top-maju']],
+['Coletes','Colete Nina','Lã, acrílico','R$ 150',['colete-nina']],
+['Coletes','Colete Urban','Lã, acrílico','R$ 150',['colete-urban']],
+['Coletes','Colete Arraiá','Fio Anne, '+M,'R$ 450',['colete-arraia']],
+['Shorts','Short praia','Fio Charme, '+M,'R$ 150',['short-praia']],
+['Shorts','Shortinho','Fio Charme, '+M,'R$ 150',['shortinho']],
+['Saias','Saia Copa26','Fio Charme, '+M,'R$ 190',['saia-copa']],
+['Saias','Saia','Fio Barroco, algodão','R$ 130',['saia']],
+['Biquínis','Biquíni','','R$ 200',['biquini']],
+['Acessórios','Bandana','Fio Anne, '+M,'R$ 50',['bandana-1','bandana-2']],
+['Acessórios','Bandana Copa26','Fio Amigurumi, '+M,'R$ 120',['bandana-copa-1','bandana-copa-2']],
+['Acessórios','Headpiece Copa26','Fio Charme, '+M,'R$ 80',['headpiece-1','headpiece-2']],
+['Sousplat','Sousplat','Barbante, algodão','R$ 25 a unidade',['sousplat']],
+['Aplicações','Aplicações','O preço varia com o material e o estilo','Sob consulta',['aplicacoes']]
+].map(([cat,nome,fio,preco,fotos,cores])=>({cat,nome,fio,preco,fotos,cores,id:'peca-'+nome.toLowerCase().normalize('NFD').replace(/[^a-z0-9 ]/g,'').replace(/ +/g,'-')}));
+
+const $=i=>document.getElementById(i),folha=$('folha');
+const suave=()=>matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
+const pilha='<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="3" y="7" width="14" height="14" rx="3"/><path d="M8 3h10a3 3 0 013 3v10" stroke-linecap="round"/></svg>';
+const alt=(p,i)=>p.nome+(p.cores?' '+p.cores[i]:'')+(p.fotos.length>1?`, foto ${i+1} de ${p.fotos.length}`:'');
+const indice=el=>Math.round(el.scrollLeft/(el.clientWidth||1));
+let cat='Todas',atual=null,foto=0,editada=false,porToque=false;
+
+function chips(){
+  const n={};PECAS.forEach(p=>n[p.cat]=(n[p.cat]||0)+1);
+  $('chips').innerHTML=['Todas',...Object.keys(n)].map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cat}">${c}<span>${n[c]||PECAS.length}</span></button>`).join('');
+}
+function grade(){
+  $('grade').innerHTML=PECAS.map((p,k)=>cat!=='Todas'&&p.cat!==cat?'':`<article class="peca" data-k="${k}"><div class="capa"><div class="fotos">${p.fotos.map((f,i)=>`<img src="img/${f}.webp" alt="${alt(p,i)}" loading="lazy">`).join('')}</div>${p.fotos.length>1?`<span class="selo">${pilha}${p.fotos.length} fotos</span><div class="pontos"><span>${p.fotos.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</span></div>`:''}</div>
+<div class="info"><h3><button type="button">${p.nome}</button></h3>${p.fio?`<p class="fio">${p.fio}</p>`:''}<p class="preco">${p.preco}</p><button type="button" class="btn sec" aria-label="${p.cat==='Aplicações'?'Pedir orçamento de aplicações':'Encomendar '+p.nome}">${p.cat==='Aplicações'?'Orçamento':'Encomendar'}</button></div></article>`).join('');
+}
+function texto(){
+  const p=atual;
+  if(p.cat==='Aplicações')return 'Oi, Du! Vi o seu catálogo e quero um orçamento de aplicação de crochê. Posso te mandar uma foto da peça em que quero aplicar?';
+  return `Oi, Du! Vi o seu catálogo e quero encomendar: ${p.nome}${p.cores?', cor '+p.cores[foto]:''} (${p.preco}). Pode me confirmar o valor e o prazo?`;
+}
+function marcar(i){
+  foto=i;
+  document.querySelectorAll('#minis button').forEach((b,j)=>{b.setAttribute('aria-pressed',j===i)});
+  const c=$('conta');if(c)c.textContent=`${i+1} de ${atual.fotos.length}`+(atual.cores?`: ${atual.cores[i]}`:'');
+  if($('ant')){$('ant').hidden=i===0;$('prox').hidden=i===atual.fotos.length-1}
+  if(!editada)$('msg').value=texto();
+}
+function irPara(i,b=suave()){const f=$('palco').querySelector('.fotos');f.scrollTo({left:i*f.clientWidth,behavior:b})}
+function abrir(p,i=0){
+  atual=p;editada=false;$('aviso').textContent='';
+  const v=p.fotos.length>1,seta=d=>`<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
+  $('palco').innerHTML=`<div class="fotos">${p.fotos.map((f,j)=>`<div class="quadro"><img class="fundo" src="img/${f}.webp" alt=""><img src="img/${f}.webp" alt="${alt(p,j)}"></div>`).join('')}</div>`+(v?`<span class="selo">${pilha}<span id="conta"></span></span><button type="button" class="redondo ant" id="ant" aria-label="Foto anterior">${seta('M15 5l-7 7 7 7')}</button><button type="button" class="redondo prox" id="prox" aria-label="Próxima foto">${seta('M9 5l7 7-7 7')}</button>`:'');
+  $('minis').hidden=!v;$('minis').style.display=v?'':'none';
+  $('minis').innerHTML=v?p.fotos.map((f,j)=>`<button type="button" aria-label="Ver ${alt(p,j)}"><img src="img/${f}.webp" alt=""></button>`).join(''):'';
+  $('fNome').textContent=p.nome;$('fPreco').textContent=p.preco;$('fFio').textContent=p.fio;
+  marcar(i);
+  if(!folha.open)folha.showModal();
+  document.documentElement.classList.add('travado');
+  $('rola').scrollTop=0;irPara(i,'auto');
+  $('palco').querySelector('.fotos').addEventListener('scroll',e=>{const n=indice(e.target);if(n!==foto)marcar(n)},{passive:true});
+}
+function pedir(k,i){const p=PECAS[k];porToque=true;abrir(p,i);if(location.hash.slice(1)!==p.id)location.hash=p.id}
+function fechar(){
+  if(folha.open)folha.close();
+  document.documentElement.classList.remove('travado');
+  if(porToque&&location.hash.startsWith('#peca-')){porToque=false;history.back()}
+}
+$('chips').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  cat=b.dataset.c;
+  document.querySelectorAll('#chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const c=$('chips');c.scrollTo({left:b.offsetLeft-c.offsetLeft-(c.clientWidth-b.offsetWidth)/2,behavior:suave()});
+  grade();
+  const y=$('grade').getBoundingClientRect().top+scrollY-66;if(scrollY>y)scrollTo(0,y);
+});
+$('grade').addEventListener('click',e=>{
+  const a=e.target.closest('.peca');if(!a||!e.target.closest('button,.fotos'))return;
+  pedir(+a.dataset.k,indice(a.querySelector('.fotos')));
+});
+$('grade').addEventListener('scroll',e=>{
+  if(!e.target.classList?.contains('fotos'))return;
+  const n=indice(e.target);e.target.parentNode.querySelectorAll('.pontos i').forEach((x,i)=>x.classList.toggle('on',i===n));
+},{capture:true,passive:true});
+folha.addEventListener('click',e=>{
+  if(e.target===folha||e.target.closest('#fechar'))return fechar();
+  if(e.target.closest('#ant'))return irPara(foto-1);
+  if(e.target.closest('#prox'))return irPara(foto+1);
+  const m=e.target.closest('#minis button');if(m)irPara([...$('minis').children].indexOf(m));
+});
+folha.addEventListener('cancel',e=>{e.preventDefault();fechar()});
+$('msg').addEventListener('input',()=>{editada=true});
+$('enviar').addEventListener('click',()=>{
+  const falhou=()=>{$('msg').select();$('aviso').textContent=document.execCommand('copy')?'Mensagem copiada. Cole no direct.':'Não deu para copiar. Selecione o texto e copie.'};
+  try{navigator.clipboard.writeText($('msg').value).then(()=>{$('aviso').textContent='Mensagem copiada. Cole no direct.'},falhou)}catch{falhou()}
+});
+function rota(){
+  const p=PECAS.find(x=>'#'+x.id===location.hash);
+  if(p){if(!folha.open||atual!==p)abrir(p)}
+  else{porToque=false;if(folha.open)folha.close();document.documentElement.classList.remove('travado')}
+}
+addEventListener('hashchange',rota);
+// o link ig.me só funciona no app do Instagram; no computador, abre o perfil
+if(!matchMedia('(pointer:coarse)').matches){
+  $('enviar').href='https://www.instagram.com/crochet_dadu/';
+  $('rotulo').textContent='Copiar e abrir o Instagram';
+  $('dica').textContent='Ao tocar no botão, a mensagem é copiada e o perfil abre. Lá, clique em Mensagem, cole e envie.';
+}
+chips();grade();
+const inicio=d=>{rota();if(d?.id){const p=PECAS.find(x=>x.id===d.id);if(p){abrir(p,d.foto);if(d.txt!=null){editada=true;$('msg').value=d.txt}}}};
+const h=window.claude?.hot;
+h?.snapshot?.(()=>folha.open?{id:atual.id,foto,txt:editada?$('msg').value:null}:{});
+h?.ready?h.ready(inicio):inicio(h?.data);
+}
+</script>
+</body>
+</html>
